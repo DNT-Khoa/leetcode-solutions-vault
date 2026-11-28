@@ -1,0 +1,9 @@
+{
+  "slug": "min-cost-to-connect-all-points",
+  "title": "Min Cost to Connect All Points",
+  "difficulty": "Medium",
+  "questionId": "1706",
+  "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+  "exampleTestcases": "[[0,0],[2,2],[3,10],[5,2],[7,0]]\n[[3,12],[-2,5],[-4,1]]",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public int minCostConnectPoints(int[][] points) {\n        \n    }\n}\n"
+}
