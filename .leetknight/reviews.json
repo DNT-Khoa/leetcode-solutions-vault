@@ -626,10 +626,10 @@
       "title": "Min Cost to Connect All Points",
       "difficulty": "Medium",
       "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
-      "rating": "hard",
-      "attempts": 1,
+      "rating": "medium",
+      "attempts": 2,
       "firstSolved": "2026-11-28T18:33:49.492956+00:00",
-      "lastAttempt": "2026-11-28T18:33:49.492956+00:00"
+      "lastAttempt": "2026-11-28T20:12:43.066105+00:00"
     }
   }
 }

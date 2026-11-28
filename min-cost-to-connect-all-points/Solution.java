@@ -1,34 +1,36 @@
 
-import java.util.Comparator;
-import java.util.PriorityQueue;
+import java.util.Arrays;
 
-// Time:  O(N^2*log(N)) where N is the number points
-// Space: O(N^2)
+// Time:  O(N^2) where N is the number of points
+// Space: O(N)
 
 class Solution {
 
     public int minCostConnectPoints(int[][] points) {
-        boolean[] inTree = new boolean[points.length];
+        int n = points.length;
+        boolean[] inTree = new boolean[n];
 
-        // [weight, index]
-        PriorityQueue<int[]> pq = new PriorityQueue<>(Comparator.comparingInt(e -> e[0]));
-        pq.offer(new int[]{0, 0});
+        int[] minDist = new int[n];
+        Arrays.fill(minDist, Integer.MAX_VALUE);
+        minDist[0] = 0;
 
         int cost = 0;
-        while (!pq.isEmpty()) {
-            int[] e = pq.poll();
-            int w = e[0], i = e[1];
+        for (int i = 0; i < n; i++) {
+            int idxMinWeight = -1;
+            for (int j = 0; j < n; j++) {
+                if (!inTree[j] && (idxMinWeight == -1 || minDist[j] < minDist[idxMinWeight])) {
+                    idxMinWeight = j;
+                }
+            }
 
-            if (inTree[i]) continue; // skip visited point
-            inTree[i] = true;
-            cost += w;
+            inTree[idxMinWeight] = true;
+            int[] point = points[idxMinWeight];
+            cost += minDist[idxMinWeight];
 
-            int[] currentPoint = points[i];
-            for (int idx = 0; idx < points.length; idx++) {
-                if (inTree[idx]) continue;
-                int[] neighborPoint = points[idx];
-                int weight = Math.abs(neighborPoint[0] - currentPoint[0]) + Math.abs(neighborPoint[1] - currentPoint[1]);
-                pq.offer(new int[]{weight, idx});
+            for (int k = 0; k < n; k++) {
+                if (inTree[k]) continue;
+                int[] neighborPoint = points[k];
+                minDist[k] = Math.min(minDist[k], Math.abs(neighborPoint[0] - point[0]) + Math.abs(neighborPoint[1] - point[1]));
             }
         }
 
