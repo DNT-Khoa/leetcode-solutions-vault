@@ -334,6 +334,48 @@ Which version is faster depends on E:
 | Sparse (road map) | ≈ V | O(V log V) | O(V²) | heap |
 | Dense (1584) | ≈ V² | O(V² log V) | O(V²) | array |
 
+### Isn't E log V always faster than V²?
+
+No. E log V only **looks** smaller because it hides E. The two formulas use different variables, so you can't compare them until you know how E relates to V. E ranges from about V (sparse) to about V² (dense, every pair connected).
+
+**Plugging in V = 1000.** First, where the 10 comes from: log V means log base 2, the number of times you double 1 to reach V.
+
+```
+2^10 = 1024 ≈ 1000   →   log₂(1000) ≈ 10
+```
+
+That's about how many levels a heap of 1000 items has, so each push or pop costs about 10 steps.
+
+**Sparse graph** (E ≈ V = 1,000 edges):
+
+```
+heap:   E × log V  =  1,000 edges × ~10 steps        ≈     10,000
+array:  V × V      =  1,000 rounds × 1,000 scanned  =  1,000,000
+```
+
+The array does V rounds and scans all V nodes in every round, even when each node has only one or two real edges, so most of that scanning is wasted. The heap only does work for edges that actually exist.
+
+**Dense graph** (E ≈ V² = 1,000,000 edges):
+
+```
+heap:   E × log V  =  1,000,000 edges × ~10 steps   ≈  10,000,000
+array:  V × V      =  1,000 rounds × 1,000 scanned  =   1,000,000
+```
+
+A complete undirected graph has exactly V(V - 1)/2, about 500,000 edges. Big-O ignores the ½, so it's rounded to 1,000,000 here. The array number **didn't change**: it's always V × V, however many edges there are.
+
+| | Heap: E × log V | Array: V × V | Winner |
+|---|---|---|---|
+| Sparse (E ≈ 1,000) | ≈ 10,000 | 1,000,000 | heap, about 100× less |
+| Dense (E ≈ 1,000,000) | ≈ 10,000,000 | 1,000,000 | array, about 10× less |
+
+The heap's cost **grows with the number of edges**. The array's cost **stays fixed at V²**. So once there are enough edges, the array comes out ahead. Roughly, the crossover is at E ≈ V² / log V:
+
+- **Heap**: you're given an edge list, or an adjacency list with a modest number of edges.
+- **Array**: every node connects to every other node, or nearly so.
+
+These are rough counts, since Big-O ignores constants. Read them as "about how much work," not exact step counts. What matters is the size of the gap.
+
 ## Pitfalls checklist
 
 - [ ] The graph is **undirected**: add every edge both ways.
