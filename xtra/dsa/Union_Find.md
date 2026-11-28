@@ -259,4 +259,4 @@ Next, roughly in order of difficulty:
 | [685. Redundant Connection II](https://leetcode.com/problems/redundant-connection-ii/) | Hard | directed version: handle a node with two parents separately |
 | [778. Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | add cells in order of height until top-left and bottom-right connect |
 
-Related docs: [Graph DFS](Graph_DFS.md), [Graph BFS](Graph_BFS.md), [Topological Sort](Topological_Sort.md).
+Related docs: [Graph DFS](Graph_DFS.md), [Graph BFS](Graph_BFS.md), [Topological Sort](Topological_Sort.md), [Prim's MST](Prim_MST.md) (Kruskal's comparison).

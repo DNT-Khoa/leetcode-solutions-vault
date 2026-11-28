@@ -325,4 +325,4 @@ Solved in this repo: [743. Network Delay Time](../../network-delay-time/notes.md
 | [1976. Number of Ways to Arrive at Destination](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/) | Medium | count the shortest paths while relaxing; needs `long` |
 | [882. Reachable Nodes In Subdivided Graph](https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/) | Hard | Dijkstra, then count partial edges |
 
-Related docs: [Heap & PriorityQueue](Heap_PriorityQueue.md), [Graph BFS](Graph_BFS.md) (unweighted shortest path, 0-1 BFS), [Union-Find](Union_Find.md).
+Related docs: [Heap & PriorityQueue](Heap_PriorityQueue.md), [Graph BFS](Graph_BFS.md) (unweighted shortest path, 0-1 BFS), [Union-Find](Union_Find.md), [Prim's MST](Prim_MST.md).
