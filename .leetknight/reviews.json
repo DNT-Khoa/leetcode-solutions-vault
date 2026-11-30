@@ -630,6 +630,16 @@
       "attempts": 2,
       "firstSolved": "2026-11-28T18:33:49.492956+00:00",
       "lastAttempt": "2026-11-28T20:12:43.066105+00:00"
+    },
+    "swim-in-rising-water": {
+      "slug": "swim-in-rising-water",
+      "title": "Swim in Rising Water",
+      "difficulty": "Hard",
+      "url": "https://leetcode.com/problems/swim-in-rising-water/",
+      "rating": "hard",
+      "attempts": 1,
+      "firstSolved": "2026-11-30T12:31:19.234048+00:00",
+      "lastAttempt": "2026-11-30T12:31:19.234048+00:00"
     }
   }
 }
