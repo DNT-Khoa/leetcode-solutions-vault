@@ -34,7 +34,7 @@ Keep `dist[v]`, the best distance to `v` found so far. Start with `dist[source] 
 2. Mark it **finished**. Its distance is now final.
 3. **Relax** each edge u → v with weight w: if `dist[u] + w < dist[v]`, update `dist[v]`.
 
-**Why step 2 is safe:** all weights are ≥ 0, so any other route to `u` has to pass through a node that's at least as far away as `u`, and then add more non-negative weight. It can't come out shorter. That's also why Dijkstra **breaks with negative weights**: a later edge could make a "finished" distance smaller. For negative weights, use Bellman-Ford.
+**Why step 2 is safe:** all weights are ≥ 0, so any other route to `u` has to pass through a node that's at least as far away as `u`, and then add more non-negative weight. It can't come out shorter. That's also why Dijkstra **breaks with negative weights**: a later edge could make a "finished" distance smaller. For negative weights, use [Bellman-Ford](Bellman_Ford.md).
 
 A heap gives you step 1 quickly. The lazy/eager question is about how the heap handles step 3.
 
@@ -391,8 +391,8 @@ Solved in this repo: [743. Network Delay Time](../../network-delay-time/notes.md
 | [1514. Path with Maximum Probability](https://leetcode.com/problems/path-with-maximum-probability/) | Medium | multiply instead of add; max-heap instead of min-heap |
 | [1631. Path With Minimum Effort](https://leetcode.com/problems/path-with-minimum-effort/) | Medium | the path cost is the **max** edge, not the sum: Dijkstra on a grid |
 | [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | Medium | Prim's MST, Dijkstra-shaped; complete graph, so try the O(V²) version |
-| [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | a stop limit breaks plain Dijkstra; learn Bellman-Ford |
+| [787. Cheapest Flights Within K Stops](../../cheapest-flights-within-k-stops/notes.md) | Medium | solved with [Bellman-Ford](Bellman_Ford.md); a stop limit breaks plain Dijkstra |
 | [1976. Number of Ways to Arrive at Destination](https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/) | Medium | count the shortest paths while relaxing; needs `long` |
 | [882. Reachable Nodes In Subdivided Graph](https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/) | Hard | Dijkstra, then count partial edges |
 
-Related docs: [Heap & PriorityQueue](Heap_PriorityQueue.md), [Graph BFS](Graph_BFS.md) (unweighted shortest path, 0-1 BFS), [Union-Find](Union_Find.md), [Prim's MST](Prim_MST.md), [Minimax Path](Minimax_Path.md).
+Related docs: [Bellman-Ford](Bellman_Ford.md), [Heap & PriorityQueue](Heap_PriorityQueue.md), [Graph BFS](Graph_BFS.md) (unweighted shortest path, 0-1 BFS), [Union-Find](Union_Find.md), [Prim's MST](Prim_MST.md), [Minimax Path](Minimax_Path.md).
