@@ -177,7 +177,7 @@ V = number of courses, E = number of prerequisites. Space covers the adjacency l
 
 ## Problems for further practice
 
-Solved in this repo: [207. Course Schedule](../../course-schedule/notes.md), [210. Course Schedule II](../../course-schedule-ii/notes.md).
+Solved in this repo: [207. Course Schedule](../../course-schedule/notes.md), [210. Course Schedule II](../../course-schedule-ii/notes.md), [269. Alien Dictionary](../../alien-dictionary/notes.md).
 
 Next, roughly in order of difficulty:
 
@@ -188,7 +188,6 @@ Next, roughly in order of difficulty:
 | [1462. Course Schedule IV](https://leetcode.com/problems/course-schedule-iv/) | Medium | topological order, then pass each node's prerequisite set forward |
 | [310. Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | Medium | Kahn's-style peeling of leaves from the outside in (undirected) |
 | [2115. Find All Possible Recipes from Given Supplies](https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/) | Medium | Kahn's with supplies as the starting nodes |
-| [269. Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | Hard (Premium) | build edges from the first different letter of adjacent words, then sort |
 | [329. Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | DFS with memo, or Kahn's by levels on the grid |
 | [1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | two levels of topological sort: groups, then items |
 
