@@ -650,6 +650,16 @@
       "attempts": 1,
       "firstSolved": "2026-12-03T12:34:35.908785+00:00",
       "lastAttempt": "2026-12-03T12:34:35.908785+00:00"
+    },
+    "climbing-stairs": {
+      "slug": "climbing-stairs",
+      "title": "Climbing Stairs",
+      "difficulty": "Easy",
+      "url": "https://leetcode.com/problems/climbing-stairs/",
+      "rating": "easy",
+      "attempts": 3,
+      "firstSolved": "2026-12-05T16:52:28.592074+00:00",
+      "lastAttempt": "2026-12-05T17:01:18.980460+00:00"
     }
   }
 }

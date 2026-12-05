@@ -1,0 +1,9 @@
+{
+  "slug": "climbing-stairs",
+  "title": "Climbing Stairs",
+  "difficulty": "Easy",
+  "questionId": "70",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "exampleTestcases": "2\n3",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public int climbStairs(int n) {\n        \n    }\n}\n"
+}
