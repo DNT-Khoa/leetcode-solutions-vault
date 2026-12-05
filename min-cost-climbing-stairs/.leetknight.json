@@ -1,0 +1,9 @@
+{
+  "slug": "min-cost-climbing-stairs",
+  "title": "Min Cost Climbing Stairs",
+  "difficulty": "Easy",
+  "questionId": "747",
+  "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+  "exampleTestcases": "[10,15,20]\n[1,100,1,1,1,100,1,1,100,1]",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public int minCostClimbingStairs(int[] cost) {\n        \n    }\n}\n"
+}
