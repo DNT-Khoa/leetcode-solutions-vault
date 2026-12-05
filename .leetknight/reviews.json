@@ -680,6 +680,16 @@
       "attempts": 1,
       "firstSolved": "2026-12-05T19:44:22.577764+00:00",
       "lastAttempt": "2026-12-05T19:44:22.577764+00:00"
+    },
+    "house-robber-ii": {
+      "slug": "house-robber-ii",
+      "title": "House Robber II",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/house-robber-ii/",
+      "rating": "medium",
+      "attempts": 1,
+      "firstSolved": "2026-12-05T21:28:23.057736+00:00",
+      "lastAttempt": "2026-12-05T21:28:23.057736+00:00"
     }
   }
 }

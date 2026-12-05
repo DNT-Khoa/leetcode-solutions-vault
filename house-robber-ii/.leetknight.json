@@ -1,0 +1,9 @@
+{
+  "slug": "house-robber-ii",
+  "title": "House Robber II",
+  "difficulty": "Medium",
+  "questionId": "213",
+  "url": "https://leetcode.com/problems/house-robber-ii/",
+  "exampleTestcases": "[2,3,2]\n[1,2,3,1]\n[1,2,3]",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public int rob(int[] nums) {\n        \n    }\n}\n"
+}
