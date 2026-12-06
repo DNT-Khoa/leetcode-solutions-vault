@@ -1,0 +1,9 @@
+{
+  "slug": "palindromic-substrings",
+  "title": "Palindromic Substrings",
+  "difficulty": "Medium",
+  "questionId": "647",
+  "url": "https://leetcode.com/problems/palindromic-substrings/",
+  "exampleTestcases": "\"abc\"\n\"aaa\"",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public int countSubstrings(String s) {\n        \n    }\n}\n"
+}

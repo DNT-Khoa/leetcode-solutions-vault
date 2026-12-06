@@ -700,6 +700,16 @@
       "attempts": 1,
       "firstSolved": "2026-12-06T17:46:44.331930+00:00",
       "lastAttempt": "2026-12-06T17:46:44.331930+00:00"
+    },
+    "palindromic-substrings": {
+      "slug": "palindromic-substrings",
+      "title": "Palindromic Substrings",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/palindromic-substrings/",
+      "rating": "medium",
+      "attempts": 1,
+      "firstSolved": "2026-12-06T18:05:44.768984+00:00",
+      "lastAttempt": "2026-12-06T18:05:44.768984+00:00"
     }
   }
 }
