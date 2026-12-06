@@ -1,0 +1,9 @@
+{
+  "slug": "longest-palindromic-substring",
+  "title": "Longest Palindromic Substring",
+  "difficulty": "Medium",
+  "questionId": "5",
+  "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+  "exampleTestcases": "\"babad\"\n\"cbbd\"",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public String longestPalindrome(String s) {\n        \n    }\n}\n"
+}
