@@ -1,0 +1,9 @@
+{
+  "slug": "decode-ways",
+  "title": "Decode Ways",
+  "difficulty": "Medium",
+  "questionId": "91",
+  "url": "https://leetcode.com/problems/decode-ways/",
+  "exampleTestcases": "\"12\"\n\"226\"\n\"06\"",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public int numDecodings(String s) {\n        \n    }\n}\n"
+}

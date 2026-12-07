@@ -710,6 +710,16 @@
       "attempts": 1,
       "firstSolved": "2026-12-06T18:05:44.768984+00:00",
       "lastAttempt": "2026-12-06T18:05:44.768984+00:00"
+    },
+    "decode-ways": {
+      "slug": "decode-ways",
+      "title": "Decode Ways",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/decode-ways/",
+      "rating": "hard",
+      "attempts": 6,
+      "firstSolved": "2026-12-07T10:16:35.102201+00:00",
+      "lastAttempt": "2026-12-07T14:15:41.940355+00:00"
     }
   }
 }
