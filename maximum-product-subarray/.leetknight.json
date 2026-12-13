@@ -1,0 +1,9 @@
+{
+  "slug": "maximum-product-subarray",
+  "title": "Maximum Product Subarray",
+  "difficulty": "Medium",
+  "questionId": "152",
+  "url": "https://leetcode.com/problems/maximum-product-subarray/",
+  "exampleTestcases": "[2,3,-2,4]\n[-2,0,-1]",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public int maxProduct(int[] nums) {\n        \n    }\n}\n"
+}

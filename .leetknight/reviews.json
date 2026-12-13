@@ -720,6 +720,16 @@
       "attempts": 6,
       "firstSolved": "2026-12-07T10:16:35.102201+00:00",
       "lastAttempt": "2026-12-07T14:15:41.940355+00:00"
+    },
+    "maximum-product-subarray": {
+      "slug": "maximum-product-subarray",
+      "title": "Maximum Product Subarray",
+      "difficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-product-subarray/",
+      "rating": "medium",
+      "attempts": 1,
+      "firstSolved": "2026-12-13T16:14:06.355434+00:00",
+      "lastAttempt": "2026-12-13T16:14:06.355434+00:00"
     }
   }
 }
