@@ -1,0 +1,9 @@
+{
+  "slug": "word-break",
+  "title": "Word Break",
+  "difficulty": "Medium",
+  "questionId": "139",
+  "url": "https://leetcode.com/problems/word-break/",
+  "exampleTestcases": "\"leetcode\"\n[\"leet\",\"code\"]\n\"applepenapple\"\n[\"apple\",\"pen\"]\n\"catsandog\"\n[\"cats\",\"dog\",\"sand\",\"and\",\"cat\"]",
+  "initialCode": "// Time:  O(?)\n// Space: O(?)\n\nclass Solution {\n    public boolean wordBreak(String s, List<String> wordDict) {\n        \n    }\n}\n"
+}
